@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<!--Star HTML File-->
+<html lang="en">
+    <!--Start Head-->
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--ICON Link-->
+        <link rel="icon" href="images/istockphoto-1291418648-1024x1024.jpg">
+        <!--Font Awesom Link-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <!-- Link Swiper's CSS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+        <!-- CSS Link-->
+        <link rel="stylesheet" href="style/style.css">
+        <link rel="stylesheet" href="style/contact.css">
+        <title>Epics | Online  Store</title>
+    </head>
+
+    <!--End Head-->
+
+    <!--Start Body-->
+
+    <body>
+
+        <!--Cart Section-->
+
+        <div class="cart">
+            <div class="top_cart">
+                <h3>Cart Items : <span class="Count_item_cart">0</span></h3>
+                <span onclick="open_close_cart()" class="close_cart"><i class="fa-regular fa-circle-xmark"></i></span>
+            </div>
+            <div class="items_in_cart" id="cart_items">
+                
+            </div>
+            <div class="bottom_cart">
+                <div class="total">
+                    <p>subtotal</p>
+                    <p class="price_cart_total">0$</p>
+                </div>
+                <div class="button_cart">
+                    <a href="checkout.html" class="btn_cart btn">Checkout</a>
+                    <span onclick="open_close_cart()" class="btn_cart trans_bg btn">Shop More</span>
+                </div>
+            </div>
+        </div>
+
+        <!--Header Section-->
+
+        <header>
+            <!--Top_Header Section-->
+
+            <div class="top_header">
+                <div class="container">
+                    <a href="index.html" class="logo"><img src="images/istockphoto-1291418648-1024x1024.jpg" alt=""></a>
+                    <form action="" class="search_box">
+                        <div class="select_box">
+                            <select id="category" name="category">
+                                <option value="All Categories">All Categories</option>
+                                <option value="Electronics & Digitals">Electronics & Digitals</option>
+                                <option value="Phones & Tablet">Phones & Tablet</option>
+                                <option value="Fashion & Clothings">Fashion & ClothingsAll Categories</option>
+                                <option value="Television & Monitor">Television & Monitor</option>
+                                <option value="Jewelry & Watches">Jewelry & Watches</option>
+                                <option value="Washing Machine">Washing Machine</option>
+                                <option value="Toys & Hobbies">Toys & Hobbies</option>
+                            </select>
+                        </div>
+                        <input type="text" name="search" id="search" placeholder="Search For Products..." required>
+                        <button type="submit">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                    <div class="header_icons">
+                        <div class="icon">
+                            <a href="#">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="count count-favourite">0</span>
+                            </a>
+                        </div>
+                        <div onclick="open_close_cart()" class="icon">
+                            <a href="#">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                <span class="count count_item-header">0</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!--Bottom_Header Section-->
+
+            <div class="bottom_header">
+                <br>
+                <div class="container">
+                    <nav class="nav">
+                        <span onclick="open_Menu()" class="open_menu"><i class="fa-solid fa-bars"></i></span>
+                        <div class="category_nav">
+                            <div onclick="Open_Categ_list()" class="category_btn">
+                                <i class="fa-solid fa-bars"></i>
+                                <p>Browse Category</p>
+                                <i class="fa-solid fa-angle-down"></i>
+                            </div>
+                            <div class="category_nav_list">
+                                <a href="#">Top 10 Offers</a>
+                                <a href="#">Electronics & Digitals</a>
+                                <a href="#">Phones & Tablet</a>
+                                <a href="#">Telivsion & Monitor</a>
+                                <a href="#">Fashion & Clothings</a>
+                                <a href="#">Jewelry & Watches</a>
+                                <a href="#">Toys & Hobbies</a>
+                            </div>
+                        </div>
+                        <ul class="nav_links">
+                            <span onclick="open_Menu()" class="close_menu"><i class="fa-regular fa-circle-xmark"></i></span>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="accesories.html">Accesories</a></li>
+                            <li class="active"><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                    <div class="login_signup btns">
+                        <a href="login.html" class="btn">login <i class="fa-solid fa-right-to-bracket"></i></a>
+                        <a href="signup.html" class="btn">sign Up <i class="fa-solid fa-user-plus"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+        <br><br><br><br><br><br><br>
+
+        <!--Contact Section-->
+
+        <section class="contact">
+            <div class="content">
+                <h2>Contact Us</h2><br>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Consectetur dignissimos assumenda sequi nulla voluptatum! Excepturi id nisi sapiente.
+                </p>
+            </div>
+            <div class="container">
+                <div class="contactInfo">
+                    <div class="box">
+                        <div class="icon">
+                            <b></b><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Address</h3>
+                            <p>Al-Thawra Street Near Abu-Ali Cheiken <br> Tartous City , Syria <br>22545121</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="icon">
+                            <b></b><i class="fa-solid fa-phone" aria-hidden="true"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Phone</h3>
+                            <p>+963 507-475-6094</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="icon">
+                            <b></b><i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Email</h3>
+                            <p>allosh.most.wanted.19299@gmail.com</p>
+                        </div>
+                    </div>
+                    <h2 class="txt">Connect With Us</h2>
+                    <ul class="sci">
+                        <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    </ul>
+                </div>
+                <div class="contactForm">
+                    <form >
+                        <h2>Send Message</h2>
+                        
+                        <div class="inputBox">
+                            <input type="text" name="" required>
+                            <span>Full Name</span>
+                        </div>
+                        <div class="inputBox">
+                            <input type="email" name="" required>
+                            <span>Email</span>
+                        </div>
+                        <div class="inputBox">
+                            <textarea required></textarea>
+                            <span>Type Your Message...</span>
+                        </div>
+                        <div class="inputBox">
+                            <input type="submit" value="Send">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </body>
+
+    <!--End Body-->
+</html>
+<!--End HTML File-->
